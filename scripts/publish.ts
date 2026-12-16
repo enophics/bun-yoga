@@ -18,7 +18,7 @@ const packageJson: PackageJson = JSON.parse(
   readFileSync(join(rootDir, "package.json"), "utf8")
 );
 
-console.log(`Publishing @opentui/yoga@${packageJson.version}...`);
+console.log(`Publishing @clawtui/yoga@${packageJson.version}...`);
 console.log("Make sure you've run the pre-publish validation script first!");
 
 const libDir = join(rootDir, "dist");
@@ -57,4 +57,4 @@ Object.entries(packageJsons).forEach(([dir, { name, version }]) => {
   console.log(`Successfully published '${name}@${version}'`);
 });
 
-console.log(`\nAll @opentui/yoga packages published successfully!`);
+console.log(`\nAll @clawtui/yoga packages published successfully!`);
